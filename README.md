@@ -8,6 +8,15 @@ NanoPlay is firmware that turns a small ESP32 board with a touch screen into a r
 
 *CarPlay on an ESP-Mosaico: music apps and AI assistants from the phone.*
 
+## What works today
+
+- Sound two ways: AirPlay audio, or CarPlay with picture and touch.
+- Most music apps out of the box, because CarPlay brings them: Apple Music, Spotify, Podcasts, SoundCloud.
+- Most AI voice assistants, and Siri.
+- Phone calls: make a call and take a call.
+
+The hardest part was video. CarPlay sends H.264 High profile, and the board decodes it in software, so NanoPlay carries its own fork of FFmpeg tuned for the chip.
+
 ## Status
 
 Not released yet. It runs on my desk on two boards:
